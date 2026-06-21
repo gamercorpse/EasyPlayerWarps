@@ -1,0 +1,22 @@
+settings:
+  max-warp-name-length: 24
+  allow-overwrite-own-warps: true
+  default-warp-limit: 0
+
+storage:
+  # Available types:
+  # yaml
+  # mysql
+  type: yaml
+
+  yaml:
+    file: warps.yml
+
+  mysql:
+    host: localhost
+    port: 3306
+    database: easyplayerwarps
+    username: root
+    password: password
+    table: player_warps
+    use-ssl: false

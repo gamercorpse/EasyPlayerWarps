@@ -1,0 +1,69 @@
+name: EasyPlayerWarps
+version: 1.0.0
+main: com.gamercorpse.easyplayerwarps.EasyPlayerWarps
+api-version: '1.21'
+folia-supported: true
+author: Gamercorpse
+description: Player-owned warps with permission-based limits.
+
+commands:
+  pwarp:
+    description: Player warp command.
+    usage: /pwarp
+    aliases:
+      - playerwarp
+      - playerwarps
+  easyplayerwarps:
+    description: EasyPlayerWarps admin command.
+    usage: /easyplayerwarps
+    aliases:
+      - epw
+
+permissions:
+  easyplayerwarps.use:
+    description: Allows use of player warp commands.
+    default: true
+
+  easyplayerwarps.set:
+    description: Allows players to create player warps.
+    default: true
+
+  easyplayerwarps.delete:
+    description: Allows players to delete their own player warps.
+    default: true
+
+  easyplayerwarps.teleport:
+    description: Allows players to teleport to player warps.
+    default: true
+
+  easyplayerwarps.list:
+    description: Allows players to list player warps.
+    default: true
+
+  easyplayerwarps.admin:
+    description: Allows admin use of EasyPlayerWarps.
+    default: op
+
+  easyplayerwarps.admin.reload:
+    description: Allows reloading EasyPlayerWarps.
+    default: op
+
+  easyplayerwarps.admin.delete:
+    description: Allows deleting any player warp.
+    default: op
+
+  easyplayerwarps.warps.amount.1:
+    description: Allows 1 player warp.
+    default: true
+
+  easyplayerwarps.warps.amount.3:
+    description: Allows 3 player warps.
+    default: op
+
+  easyplayerwarps.warps.amount.5:
+    description: Allows 5 player warps.
+    default: op
+
+  easyplayerwarps.warps.amount.10:
+    description: Allows 10 player warps.
+    default: op

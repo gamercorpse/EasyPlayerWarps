@@ -1,0 +1,30 @@
+prefix: "<gradient:#00ff99:#00ccff>Easy Player Warps</gradient> &8» "
+
+messages:
+  no-permission: "&cYou do not have permission to do that."
+  player-only: "&cOnly players can use this command."
+  reload: "&aEasyPlayerWarps has been reloaded."
+
+  usage-player:
+    - "&7Player Warp Commands:"
+    - "&b/pwarp set <name> &8- &7Set a player warp."
+    - "&b/pwarp delete <name> &8- &7Delete one of your warps."
+    - "&b/pwarp tp <name> &8- &7Teleport to a player warp."
+    - "&b/pwarp list &8- &7List all player warps."
+
+  usage-admin:
+    - "&7Admin Commands:"
+    - "&b/easyplayerwarps reload &8- &7Reload the plugin."
+    - "&b/easyplayerwarps delete <name> &8- &7Delete any player warp."
+
+  invalid-name: "&cWarp names may only contain letters, numbers, underscores, and dashes."
+  name-too-long: "&cThat warp name is too long. Maximum length: &e%max%&c."
+  warp-limit-reached: "&cYou have reached your player warp limit of &e%limit%&c."
+  warp-set: "&aPlayer warp &e%warp% &ahas been set."
+  warp-deleted: "&aPlayer warp &e%warp% &ahas been deleted."
+  warp-not-found: "&cPlayer warp &e%warp% &cdoes not exist."
+  not-your-warp: "&cYou can only delete your own player warps."
+  teleporting: "&aTeleporting to player warp &e%warp%&a..."
+  teleport-failed: "&cTeleport failed."
+  no-warps: "&cThere are no player warps yet."
+  warp-list-header: "&7Player Warps: &f%warps%"
